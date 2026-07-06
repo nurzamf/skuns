@@ -1,0 +1,6 @@
+{
+  "name": "Portal Rasmi Kerajaan Negeri Sembilan",
+  "description": "Portal Rasmi Kerajaan Negeri Sembilan (SUKNS) - Prototaip Demo Portal Rasmi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

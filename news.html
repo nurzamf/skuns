@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berita — Portal Rasmi Kerajaan Negeri Sembilan</title>
+<meta name="description" content="Arkib berita dan kenyataan rasmi Kerajaan Negeri Sembilan. Prototaip demo klien — bukan sistem produksi sebenar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Langkau ke kandungan utama</a>
+
+<!-- =================== HEADER =================== -->
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <img class="brand-emblem" src="https://www.figma.com/api/mcp/asset/e1e7d2c3-58f7-419d-92ae-6384873b2807" alt="Jata Negeri Sembilan">
+      <div class="brand-text">
+        <p class="brand-tagline">Portal Rasmi</p>
+        <p class="brand-title">KERAJAAN NEGERI SEMBILAN</p>
+        <p class="brand-motto">Bersih &nbsp;•&nbsp; Muafakat &nbsp;•&nbsp; Sejahtera</p>
+      </div>
+    </a>
+
+    <div class="header-actions">
+      <button class="header-icon-link" data-toast="Soalan Lazim dipaparkan untuk demo sahaja.">
+        <img src="https://www.figma.com/api/mcp/asset/22594075-fd22-46cf-814e-543fcdf44531" alt="">
+        <span>Soalan Lazim</span>
+      </button>
+      <button class="header-icon-link" data-toast="Skrin Hubungi Kami dipaparkan untuk demo sahaja.">
+        <img src="https://www.figma.com/api/mcp/asset/67e4a3be-5b3c-49cf-b91d-adf278af44e4" alt="">
+        <span>Hubungi Kami</span>
+      </button>
+      <button class="header-icon-link" data-toast="Borang Aduan &amp; Maklum Balas dipaparkan untuk demo sahaja.">
+        <img src="https://www.figma.com/api/mcp/asset/8911c585-0fbd-48e5-b962-dcbafad80f2b" alt="">
+        <span>Aduan &amp; Maklumbalas</span>
+      </button>
+      <button class="header-icon-link" data-toast="Peta Laman dipaparkan untuk demo sahaja.">
+        <img src="https://www.figma.com/api/mcp/asset/62accdbb-b0f6-4d1f-8b97-c804b6733a3b" alt="">
+        <span>Peta Laman</span>
+      </button>
+      <div class="header-divider"></div>
+      <button class="search-trigger" aria-label="Buka carian" aria-expanded="false">
+        <img src="https://www.figma.com/api/mcp/asset/68830861-0386-4b1d-8bd4-0cbc56595b02" alt="">
+      </button>
+      <button class="mobile-menu-toggle" aria-label="Buka menu"><span></span><span></span><span></span></button>
+    </div>
+
+    <div class="search-panel" role="dialog" aria-label="Carian portal">
+      <form>
+        <input type="text" placeholder="Cari perkhidmatan, berita atau maklumat..." aria-label="Kata kunci carian">
+        <button type="submit">Cari</button>
+      </form>
+      <p class="search-panel-hint">Paparan demo sahaja — carian sebenar tidak disambungkan dalam prototaip ini.</p>
+    </div>
+  </div>
+</header>
+
+<!-- =================== MENU =================== -->
+<nav class="site-menu" aria-label="Navigasi utama">
+  <div class="menu-inner">
+    <ul class="nav-list">
+      <li class="nav-item"><a class="nav-link" href="index.html">Utama</a></li>
+      <li class="nav-item has-dropdown">
+        <button class="nav-link" aria-expanded="false">Korporat <img class="chev" src="https://www.figma.com/api/mcp/asset/0e9596aa-ac4e-482a-872c-99be0e5e74cb" alt=""></button>
+        <div class="mega-dropdown-panel">
+          <div class="mega-dropdown-inner">
+            <div class="mega-dropdown-header">
+              <div class="mega-dropdown-title-row">
+                <h2 class="mega-dropdown-title">Korporat <span class="title-arrow">→</span></h2>
+                <button class="mega-dropdown-close" aria-label="Tutup menu">&times;</button>
+              </div>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Mengenai PSUKNS')" class="mega-section-link">Mengenai Kami <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Profil korporat, bahagian pentadbiran, visi, misi, serta piagam pelanggan PSUKNS.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Mengenai PSUKNS')">Mengenai PSUKNS</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Visi, Misi, Moto')">Visi, Misi, Moto</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Dasar &amp; Objektif')">Dasar &amp; Objektif</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Struktur Organisasi')">Struktur Organisasi</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Bahagian / Unit')">Bahagian / Unit</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Piagam Pelanggan')">Piagam Pelanggan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Laporan Pencapaian Piagam Pelanggan')">Laporan Pencapaian</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pelan Strategik Organisasi')">Pelan Strategik Organisasi</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pelan Strategik Pendigitalan')">Pelan Strategik Pendigitalan</a></li>
+              </ul>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Pengenalan')" class="mega-section-link">Mengenai Negeri Sembilan <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Kenali keunikan sejarah, warisan Adat Perpatih, lagu kebesaran, dan bendera negeri.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pengenalan')">Pengenalan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Sejarah Penubuhan')">Sejarah Penubuhan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Adat Perpatih')">Adat Perpatih</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Struktur Pentadbiran Kerajaan Negeri')">Struktur Pentadbiran</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Lokasi')">Lokasi</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Bendera &amp; Jata')">Bendera &amp; Jata</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Lagu Kebesaran')">Lagu Kebesaran</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Undang Dan Tunku Besar Tampin')">Undang Dan Tunku Besar Tampin</a></li>
+              </ul>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Jabatan Negeri')" class="mega-section-link">Institusi &amp; Agensi <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Hubungan sinergi jabatan negeri, pejabat tanah, badan berkanun, dan PBT.</p>
+              <ul class="mega-links" style="margin-bottom: 24px;">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Jabatan Negeri')">Jabatan Negeri</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pejabat Daerah &amp; Tanah')">Pejabat Daerah &amp; Tanah</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Badan Berkanun')">Badan Berkanun</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pihak Berkuasa Tempatan')">Pihak Berkuasa Tempatan</a></li>
+              </ul>
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Rancangan Pembangunan Negeri Sembilan 2021-2025')" class="mega-section-link">Dasar &amp; Governans <span class="arrow">→</span></a>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Rancangan Pembangunan Negeri Sembilan 2021-2025')">Rancangan Pembangunan 2021-2025</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Majlis Bersama Jabatan (MBJ)')">Majlis Bersama Jabatan (MBJ)</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pekeliling Persekutuan dan Negeri')">Pekeliling Persekutuan &amp; Negeri</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Polisi Agensi')">Polisi &amp; Garis Panduan Agensi</a></li>
+              </ul>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Ketua Pegawai Digital (CDO)')" class="mega-section-link">Untuk Penjawat Awam <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Sistem pentadbiran, keselamatan ICT, muat turun borang, dan hebahan peluang kerjaya negeri.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Ketua Pegawai Digital (CDO)')">Ketua Pegawai Digital (CDO)</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pegawai Keselamatan ICT (ICTSO)')">Pegawai Keselamatan ICT (ICTSO)</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pegawai Kanan')">Pegawai Kanan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Muat Turun Borang Penjawat Awam')">Muat Turun Borang</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: CSIRTNS')">CSIRTNS</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Jawatan Kosong')" style="font-weight: 700; color: var(--red-primary);">Jawatan Kosong (Kerjaya)</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item has-dropdown">
+        <button class="nav-link" aria-expanded="false">Perkhidmatan <img class="chev" src="https://www.figma.com/api/mcp/asset/0e9596aa-ac4e-482a-872c-99be0e5e74cb" alt=""></button>
+        <div class="mega-dropdown-panel">
+          <div class="mega-dropdown-inner">
+            <div class="mega-dropdown-header">
+              <div class="mega-dropdown-title-row">
+                <h2 class="mega-dropdown-title">Perkhidmatan <span class="title-arrow">→</span></h2>
+                <button class="mega-dropdown-close" aria-label="Tutup menu">&times;</button>
+              </div>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Pembayaran Cukai Tanah')" class="mega-section-link">Perkhidmatan &amp; Bayaran <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Semak dan bayar cukai tanah secara dalam talian, aduan rakyat, GIS9, dan urusan nikah.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pembayaran Cukai Tanah')">Pembayaran Cukai Tanah</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Aduan Rakyat')">Aduan Rakyat</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: GIS9')">GIS9</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Sistem Pengurusan Perkahwinan Islam')">Sistem Pengurusan Perkahwinan Islam</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Muat Turun Borang')">Muat Turun Borang</a></li>
+              </ul>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Inisiatif Belanjawan')" class="mega-section-link">Bantuan &amp; Kebajikan <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Inisiatif belanjawan kebajikan, skim bantuan rakyat, dan dasar perumahan negeri.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Inisiatif Belanjawan')">Inisiatif Belanjawan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Dasar Perumahan Negeri Sembilan')">Dasar Perumahan Negeri Sembilan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Semakan Status Permohonan')">Semakan Status Permohonan</a></li>
+              </ul>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Tender/Sebut Harga')" class="mega-section-link">Perniagaan &amp; Tender <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Maklumat perolehan kerajaan, tender, sebut harga, serta peluang pelaburan industri.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Tender/Sebut Harga')">Tender/Sebut Harga</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pelaburan')">Pelaburan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pertanian')">Pertanian</a></li>
+              </ul>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Pendidikan')" class="mega-section-link">Sektor &amp; Ekonomi <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Informasi sektor utama termasuk pelancongan, pendidikan, kesihatan, dan keselamatan.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pendidikan')">Pendidikan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Kesihatan')">Kesihatan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pelancongan')">Pelancongan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Jenayah &amp; Keselamatan')">Jenayah &amp; Keselamatan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Kesalahan Syariah Negeri Sembilan')">Kesalahan Syariah</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Agensi Anti Dadah Kebangsaan')">Agensi Anti Dadah Kebangsaan</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Laman Informasi Pingat Negeri Sembilan Darul Khusus')">Laman Informasi Pingat</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item has-dropdown">
+        <button class="nav-link active" aria-expanded="false">Media <img class="chev" src="https://www.figma.com/api/mcp/asset/0e9596aa-ac4e-482a-872c-99be0e5e74cb" alt=""></button>
+        <div class="mega-dropdown-panel">
+          <div class="mega-dropdown-inner">
+            <div class="mega-dropdown-header">
+              <div class="mega-dropdown-title-row">
+                <h2 class="mega-dropdown-title">Media <span class="title-arrow">→</span></h2>
+                <button class="mega-dropdown-close" aria-label="Tutup menu">&times;</button>
+              </div>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Pengumuman')" class="mega-section-link">Saluran Media <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Hebahan pengumuman penting rasmi, berita terkini kerajaan, dan penerbitan agensi.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Pengumuman')">Pengumuman</a></li>
+                <li><a href="news.html">Berita</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Keratan Akhbar')">Keratan Akhbar</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Aktiviti')">Aktiviti</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Penerbitan')">Penerbitan</a></li>
+              </ul>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Foto')" class="mega-section-link">Galeri Multi-media <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Liputan lensa peristiwa, koleksi foto rasmi, dan video korporat kerajaan negeri.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Foto')">Foto</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Video')">Video</a></li>
+              </ul>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Facebook PSUKNS')" class="mega-section-link">Media Sosial <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Ikuti perkembangan dan makluman interaktif melalui akaun sosial rasmi kami.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Facebook PSUKNS')">Facebook PSUKNS</a></li>
+              </ul>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Arkib Pengumuman')" class="mega-section-link">Arkib Media <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Rujukan arkib bagi edaran pengumuman, berita terdahulu, dan album galeri lama.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Arkib Pengumuman')">Arkib Pengumuman</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Arkib Berita')">Arkib Berita</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Arkib Galeri')">Arkib Galeri</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li class="nav-item has-dropdown">
+        <button class="nav-link" aria-expanded="false">Hubungi Kami <img class="chev" src="https://www.figma.com/api/mcp/asset/0e9596aa-ac4e-482a-872c-99be0e5e74cb" alt=""></button>
+        <div class="mega-dropdown-panel">
+          <div class="mega-dropdown-inner" style="grid-template-columns: repeat(3, 1fr);">
+            <div class="mega-dropdown-header">
+              <div class="mega-dropdown-title-row">
+                <h2 class="mega-dropdown-title">Hubungi Kami <span class="title-arrow">→</span></h2>
+                <button class="mega-dropdown-close" aria-label="Tutup menu">&times;</button>
+              </div>
+            </div>
+            <div class="mega-column">
+              <a href="index.html" onclick="SUKNS_showToast('Demo: Direktori Pegawai')" class="mega-section-link">Hubungi Kami <span class="arrow">→</span></a>
+              <p class="mega-section-desc">Saluran pertanyaan, direktori pegawai kerajaan, alamat fizikal, aduan serta maklum balas.</p>
+              <ul class="mega-links">
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Direktori Pegawai')">Direktori Pegawai</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Alamat &amp; Peta Lokasi')">Alamat &amp; Peta Lokasi</a></li>
+                <li><a href="index.html" onclick="SUKNS_showToast('Demo: Aduan, Pertanyaan &amp; Maklum Balas')">Aduan, Pertanyaan &amp; Maklum Balas</a></li>
+              </ul>
+            </div>
+            <div class="mega-column" style="grid-column: span 2;">
+              <div class="mega-contact-card">
+                <div class="mega-contact-title">Pejabat Setiausaha Kerajaan Negeri Sembilan</div>
+                <div class="mega-contact-info">
+                  <p><strong>Alamat:</strong> Tingkat 5, Blok B, Wisma Negeri, 70503 Seremban, Negeri Sembilan</p>
+                  <p><strong>Telefon:</strong> +606-765 9900 | <strong>Faks:</strong> +606-765 9911</p>
+                  <p><strong>E-mel:</strong> sukns[at]ns.gov.my</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <div class="menu-right">
+      <button class="a11y-btn" aria-label="Togol mod kebolehcapaian">
+        <img src="https://www.figma.com/api/mcp/asset/6a2621f8-3ce8-42d6-b3e1-960900c7cb36" alt="">
+      </button>
+      <div class="menu-divider"></div>
+      <button class="lang-switch">
+        <span>Bahasa Malaysia</span>
+        <img src="https://www.figma.com/api/mcp/asset/e5c8246b-eb0f-45d2-b788-a808afa38a41" alt="">
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile off-canvas -->
+<div class="overlay-scrim"></div>
+<aside class="mobile-nav" aria-label="Navigasi mudah alih">
+  <button class="mobile-nav-close" aria-label="Tutup menu">&times;</button>
+  <ul>
+    <li><a href="index.html">Utama</a></li>
+    <li>
+      <button class="mobile-nav-toggle">Korporat</button>
+      <div class="mobile-submenu">
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Mengenai Kami</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Mengenai PSUKNS')">Mengenai PSUKNS</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Visi, Misi, Moto')">Visi, Misi, Moto</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Dasar &amp; Objektif')">Dasar &amp; Objektif</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Struktur Organisasi')">Struktur Organisasi</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Bahagian / Unit')">Bahagian / Unit</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Piagam Pelanggan')">Piagam Pelanggan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Laporan Pencapaian Piagam Pelanggan')">Laporan Pencapaian Piagam Pelanggan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pelan Strategik Organisasi')">Pelan Strategik Organisasi</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pelan Strategik Pendigitalan')">Pelan Strategik Pendigitalan</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Mengenai Negeri Sembilan</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pengenalan')">Pengenalan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Sejarah Penubuhan')">Sejarah Penubuhan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Adat Perpatih')">Adat Perpatih</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Struktur Pentadbiran Kerajaan Negeri')">Struktur Pentadbiran Kerajaan Negeri</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Lokasi')">Lokasi</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Bendera &amp; Jata')">Bendera &amp; Jata</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Lagu Kebesaran')">Lagu Kebesaran</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Undang Dan Tunku Besar Tampin')">Undang Dan Tunku Besar Tampin</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Institusi &amp; Agensi</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Jabatan Negeri')">Jabatan Negeri</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pejabat Daerah &amp; Tanah')">Pejabat Daerah &amp; Tanah</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Badan Berkanun')">Badan Berkanun</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pihak Berkuasa Tempatan')">Pihak Berkuasa Tempatan</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Dasar &amp; Governans</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Rancangan Pembangunan Negeri Sembilan 2021-2025')">Rancangan Pembangunan 2021-2025</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Majlis Bersama Jabatan (MBJ)')">Majlis Bersama Jabatan (MBJ)</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pekeliling Persekutuan dan Negeri')">Pekeliling Persekutuan &amp; Negeri</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Akta/Pekeliling')">Akta/Pekeliling</a>
+          <div class="mobile-submenu-subtitle">Polisi &amp; Garis Panduan Agensi</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Polisi Agensi')" style="padding-left: 12px;">Polisi Agensi</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Garis Panduan')" style="padding-left: 12px;">Garis Panduan</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Untuk Penjawat Awam</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Ketua Pegawai Digital (CDO)')">Ketua Pegawai Digital (CDO)</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pegawai Keselamatan ICT (ICTSO)')">Pegawai Keselamatan ICT (ICTSO)</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pegawai Kanan')">Pegawai Kanan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Muat Turun Borang Penjawat Awam')">Muat Turun Borang</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: CSIRTNS')">CSIRTNS</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Kerjaya</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Jawatan Kosong')">Jawatan Kosong</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <button class="mobile-nav-toggle">Perkhidmatan</button>
+      <div class="mobile-submenu">
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Perkhidmatan &amp; Bayaran</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pembayaran Cukai Tanah')">Pembayaran Cukai Tanah</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Aduan Rakyat')">Aduan Rakyat</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: GIS9')">GIS9</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Sistem Pengurusan Perkahwinan Islam')">Sistem Pengurusan Perkahwinan Islam</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Muat Turun Borang')">Muat Turun Borang</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Bantuan &amp; Kebajikan</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Inisiatif Belanjawan')">Inisiatif Belanjawan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Dasar Perumahan Negeri Sembilan')">Dasar Perumahan Negeri Sembilan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Semakan Status Permohonan')">Semakan Status Permohonan</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Sektor &amp; Ekonomi</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pelaburan')">Pelaburan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pertanian')">Pertanian</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pendidikan')">Pendidikan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Kesihatan')">Kesihatan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pelancongan')">Pelancongan</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Perniagaan &amp; Tender</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Tender/Sebut Harga')">Tender/Sebut Harga</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Keselamatan &amp; Undang-undang</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Jenayah &amp; Keselamatan')">Jenayah &amp; Keselamatan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Kesalahan Syariah Negeri Sembilan')">Kesalahan Syariah Negeri Sembilan</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Agensi Anti Dadah Kebangsaan')">Agensi Anti Dadah Kebangsaan</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Kehormatan Negeri</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Laman Informasi Pingat Negeri Sembilan Darul Khusus')">Laman Informasi Pingat</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <button class="mobile-nav-toggle active">Media</button>
+      <div class="mobile-submenu open">
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Saluran Media</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Pengumuman')">Pengumuman</a>
+          <a href="news.html" class="active" style="color: var(--gold); font-weight: bold;">Berita</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Keratan Akhbar')">Keratan Akhbar</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Aktiviti')">Aktiviti</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Penerbitan')">Penerbitan</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Galeri</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Foto')">Foto</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Video')">Video</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Arkib</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Arkib Pengumuman')">Arkib Pengumuman</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Arkib Berita')">Arkib Berita</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Arkib Galeri')">Arkib Galeri</a>
+        </div>
+        <div class="mobile-submenu-section">
+          <div class="mobile-submenu-title">Media Sosial</div>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Facebook PSUKNS')">Facebook PSUKNS</a>
+        </div>
+      </div>
+    </li>
+    <li>
+      <button class="mobile-nav-toggle">Hubungi Kami</button>
+      <div class="mobile-submenu">
+        <div class="mobile-submenu-section">
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Direktori Pegawai')">Direktori Pegawai</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Alamat &amp; Peta Lokasi')">Alamat &amp; Peta Lokasi</a>
+          <a href="index.html" onclick="SUKNS_showToast('Demo: Aduan, Pertanyaan &amp; Maklum Balas')">Aduan, Pertanyaan &amp; Maklum Balas</a>
+        </div>
+      </div>
+    </li>
+  </ul>
+</aside>
+
+<main id="main">
+  <!-- =================== PAGE TITLE / BREADCRUMB =================== -->
+  <section class="page-hero">
+    <div class="page-hero-wave" style="background-image:url('https://www.figma.com/api/mcp/asset/c709e069-6a4c-412d-bde6-5eb954c7b943')"></div>
+    <div class="page-hero-inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Utama</a>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        <span>Media</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+        <span class="current">Berita</span>
+      </nav>
+      <h1>Berita</h1>
+      <p class="updated">Kemaskini terakhir pada 29 June 2026</p>
+    </div>
+  </section>
+
+  <!-- =================== LISTING =================== -->
+  <section class="section-listing">
+    <div class="listing-inner">
+      <div class="listing-toolbar reveal">
+        <div class="search-filter-group">
+          <input type="text" placeholder="Carian..." aria-label="Cari berita mengikut tarikh atau tajuk">
+          <button type="button" class="btn-filter">Tapisan</button>
+          <button type="button" class="btn-clear">Kosongkan</button>
+        </div>
+        <button type="button" class="page-size-select">
+          <span class="page-size-value">10</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+      </div>
+
+      <div style="overflow-x:auto;">
+        <table class="news-table reveal">
+          <thead>
+            <tr>
+              <th style="width:220px;">Tarikh Diterbitkan</th>
+              <th>Tajuk</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">23 Jun 2026</td><td class="title-col">KDNK N9 Disasar Dua Kali Ganda Menjelang 2040</td></tr>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">13 Mei 2026</td><td class="title-col">e-Tanah Mula Digunakan di Negeri Sembilan</td></tr>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">24 April 2026</td><td class="title-col">Istiadat Perasmian Penggal Keempat DUN Negeri Sembilan Berjalan Lancar</td></tr>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">25 Mac 2026</td><td class="title-col">Negeri Sembilan Catat Sejarah Pelaburan Bernilai RM19.1 Bilion</td></tr>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">06 Februari 2026</td><td class="title-col">Tuanku Muhriz Zahir Kekesalan dan Kebimbangan Gejala Rasuah</td></tr>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">06 Februari 2026</td><td class="title-col">532 Terima Darjah Kebesaran, Bintang dan Pingat Negeri Sembilan</td></tr>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">16 Januari 2026</td><td class="title-col">50,000 Penjawat Awam Persekutuan Negeri Sembilan Terima RM300</td></tr>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">16 Januari 2026</td><td class="title-col">NS Terima Bayaran Premium Tanah di Gemas RM72.49 Juta</td></tr>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">30 Disember 2025</td><td class="title-col">NS Fest 2025 Pacu Ekonomi Negeri dan Landasan Promosi Tahun Melawat Negeri Sembilan 2026</td></tr>
+            <tr tabindex="0" data-href="article.html"><td class="date-col">10 Disember 2025</td><td class="title-col">Negeri Sembilan Bentang Belanjawan Negeri 2026 RM640 Juta</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="pagination-info">
+        <span class="pagination-range">Memaparkan 1-10 daripada 10 rekod</span>
+        <div class="pagination-controls"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- =================== FOOTER =================== -->
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-col">
+      <h4>Hubungi Kami</h4>
+      <p><strong>Pejabat Setiausaha Kerajaan Negeri Sembilan,</strong><br>
+      Tingkat 5, Blok A, Wisma Negeri,<br>
+      Jalan Dato' Abdul Malek,<br>
+      70503 Seremban, Negeri Sembilan.</p>
+      <p>Telefon: 606-765 9900<br>
+      Faks: 606-761 7386<br>
+      Emel: korporatsukns[at]ns[dot]gov[dot]my</p>
+    </div>
+    <div class="footer-col">
+      <h4>Pautan Agensi</h4>
+      <ul>
+        <li><a href="index.html">Pejabat Daerah dan Tanah</a></li>
+        <li><a href="index.html">Pihak Berkuasa Tempatan</a></li>
+        <li><a href="index.html">Jabatan Kerajaan</a></li>
+        <li><a href="index.html">Badan Berkanun</a></li>
+        <li><a href="index.html">Jabatan Digital Negara</a></li>
+        <li><a href="index.html">Jabatan Perdana Menteri</a></li>
+        <li><a href="index.html">MyGOV</a></li>
+        <li><a href="index.html">Lembaga Hasil Dalam Negeri (LHDN)</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Pautan Staff</h4>
+      <ul>
+        <li><a href="index.html">Web Mail</a></li>
+        <li><a href="index.html">Intranet</a></li>
+        <li><a href="index.html">MyHRMIS Mobile</a></li>
+      </ul>
+      <img class="footer-emblem" src="https://www.figma.com/api/mcp/asset/b5cfe97a-8991-4eee-88e4-c3dd525ead16" alt="Kod QR dan lambang rasmi">
+    </div>
+    <div class="footer-col">
+      <h4>Statistik Pelawat</h4>
+      <p>Jumlah Pelawat: 16,369,579</p>
+      <p><strong>Kemaskini terakhir:</strong> 29 Jun 2026</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>Hakcipta Terpelihara @ 2026 Pentadbiran Kerajaan Negeri Sembilan.</p>
+    <div class="footer-links">
+      <a href="index.html">Penafian</a>
+      <a href="index.html">Dasar Keselamatan</a>
+      <a href="index.html">Dasar Privasi</a>
+      <a href="index.html">Soalan Lazim</a>
+      <a href="index.html">Peta Laman</a>
+      <a href="index.html">MyGov</a>
+    </div>
+  </div>
+</footer>
+
+<!-- =================== AI CHATBOT WIDGET =================== -->
+<button class="chatbot-launcher" aria-label="Buka pembantu AI Perpatih@NS">
+  <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 1.85.5 3.58 1.38 5.07L2 22l5.14-1.35A9.96 9.96 0 0012 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm-3 9a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm3 0a1.5 1.5 0 110-3 1.5 1.5 0 010 3zm3 0a1.5 1.5 0 110-3 1.5 1.5 0 010 3z"/></svg>
+</button>
+<div class="chatbot-panel" role="dialog" aria-label="Pembantu AI Perpatih@NS">
+  <div class="chatbot-head">
+    <span class="chatbot-head-title">CHATBOT · AI Assistant powered by PSUKNS</span>
+    <button class="chatbot-close" aria-label="Tutup chatbot">&times;</button>
+  </div>
+  <div class="chatbot-body">
+    <div class="chatbot-msg">
+      <div class="chatbot-avatar">NS</div>
+      <div>
+        <div class="chatbot-bubble">Hai! Saya Perpatih@NS, pembantu peribadi pintar anda yang boleh menjawab persoalan mengenai urusan dan perkhidmatan berkaitan Pentadbiran Kerajaan Negeri Sembilan!</div>
+        <div class="chatbot-time">Just now</div>
+      </div>
+    </div>
+  </div>
+  <form class="chatbot-foot">
+    <input type="text" placeholder="Type your message..." aria-label="Taip mesej anda">
+    <button type="submit">Hantar</button>
+  </form>
+</div>
+
+<div class="toast-stack" aria-live="polite"></div>
+
+<script src="./script.js"></script>
+</body>
+</html>

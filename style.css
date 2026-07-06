@@ -1075,6 +1075,12 @@ button { font-family: inherit; cursor: pointer; }
   text-transform: uppercase;
   margin: 8px 0 16px;
   line-height: 1.15;
+  background: linear-gradient(to right, #B22222 0%, #F4C430 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+  display: inline-block;
 }
 .social-desc { font-size: 14px; color: var(--ink); line-height: 1.6; margin: 0 0 20px; }
 .social-icons { display: flex; align-items: center; gap: 8px; }
